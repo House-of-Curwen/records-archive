@@ -11,4 +11,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r scripts/requirements.txt
-      - run: python scripts/validate_records.py
+      - run: python scripts/generate_registers.py --validate-only
