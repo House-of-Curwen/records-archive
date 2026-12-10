@@ -1,0 +1,13 @@
+House of Curwen — Records Archive
+
+Original archive records, metadata, documentation, templates, schemas, vocabularies and derived indexes, to the extent the House of Curwen has authority to license them, are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Full text: LICENSES/CC-BY-4.0.txt
+
+Original software in scripts/ and workflow code in .github/workflows/ is licensed under the MIT License.
+Full text: LICENSES/MIT.txt
+
+Third-party material remains subject to its applicable rights and notices. No licence is granted over House of Curwen branding or logos by this notice. Website content is separately governed. Nothing here restricts public-domain material or uses permitted by law. Individual third-party notices take precedence for the material they identify.
+
+Recommended attribution: House of Curwen — Records Archive, record title and identifier where applicable, repository URL, CC BY 4.0, and indication of changes where applicable.
+https://github.com/House-of-Curwen/records-archive
