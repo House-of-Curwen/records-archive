@@ -1,0 +1,1384 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/schemas/records/inventory-and-valuation.schema.json",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/schemas/universal.schema.json"
+    },
+    {
+      "properties": {
+        "record": {
+          "properties": {
+            "type": {
+              "const": "inventory_and_valuation"
+            },
+            "collection": {
+              "const": "archives"
+            },
+            "template": {
+              "const": "templates/archives/inventory-and-valuation.md"
+            }
+          }
+        },
+        "particulars": {
+          "type": "object",
+          "properties": {
+            "deceased_or_estate": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": [
+                            "string",
+                            "number",
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "information_state": {
+                          "enum": [
+                            "unknown",
+                            "not_applicable",
+                            "unconfirmed",
+                            null
+                          ]
+                        },
+                        "precision": {
+                          "enum": [
+                            "day",
+                            "month",
+                            "year",
+                            "decade",
+                            "century",
+                            "range",
+                            "unknown",
+                            null
+                          ]
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "exact",
+                            "circa",
+                            "before",
+                            "after",
+                            "between",
+                            "uncertain",
+                            null
+                          ]
+                        },
+                        "original_expression": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "citation_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "inventory_date": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": [
+                            "string",
+                            "number",
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "information_state": {
+                          "enum": [
+                            "unknown",
+                            "not_applicable",
+                            "unconfirmed",
+                            null
+                          ]
+                        },
+                        "precision": {
+                          "enum": [
+                            "day",
+                            "month",
+                            "year",
+                            "decade",
+                            "century",
+                            "range",
+                            "unknown",
+                            null
+                          ]
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "exact",
+                            "circa",
+                            "before",
+                            "after",
+                            "between",
+                            "uncertain",
+                            null
+                          ]
+                        },
+                        "original_expression": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "citation_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "valuers": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": [
+                            "string",
+                            "number",
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "information_state": {
+                          "enum": [
+                            "unknown",
+                            "not_applicable",
+                            "unconfirmed",
+                            null
+                          ]
+                        },
+                        "precision": {
+                          "enum": [
+                            "day",
+                            "month",
+                            "year",
+                            "decade",
+                            "century",
+                            "range",
+                            "unknown",
+                            null
+                          ]
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "exact",
+                            "circa",
+                            "before",
+                            "after",
+                            "between",
+                            "uncertain",
+                            null
+                          ]
+                        },
+                        "original_expression": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "citation_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "items": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": [
+                            "string",
+                            "number",
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "information_state": {
+                          "enum": [
+                            "unknown",
+                            "not_applicable",
+                            "unconfirmed",
+                            null
+                          ]
+                        },
+                        "precision": {
+                          "enum": [
+                            "day",
+                            "month",
+                            "year",
+                            "decade",
+                            "century",
+                            "range",
+                            "unknown",
+                            null
+                          ]
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "exact",
+                            "circa",
+                            "before",
+                            "after",
+                            "between",
+                            "uncertain",
+                            null
+                          ]
+                        },
+                        "original_expression": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "citation_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "original_units_and_currency": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": [
+                            "string",
+                            "number",
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "information_state": {
+                          "enum": [
+                            "unknown",
+                            "not_applicable",
+                            "unconfirmed",
+                            null
+                          ]
+                        },
+                        "precision": {
+                          "enum": [
+                            "day",
+                            "month",
+                            "year",
+                            "decade",
+                            "century",
+                            "range",
+                            "unknown",
+                            null
+                          ]
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "exact",
+                            "circa",
+                            "before",
+                            "after",
+                            "between",
+                            "uncertain",
+                            null
+                          ]
+                        },
+                        "original_expression": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "citation_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "gross_or_net_value": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": [
+                            "string",
+                            "number",
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "information_state": {
+                          "enum": [
+                            "unknown",
+                            "not_applicable",
+                            "unconfirmed",
+                            null
+                          ]
+                        },
+                        "precision": {
+                          "enum": [
+                            "day",
+                            "month",
+                            "year",
+                            "decade",
+                            "century",
+                            "range",
+                            "unknown",
+                            null
+                          ]
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "exact",
+                            "circa",
+                            "before",
+                            "after",
+                            "between",
+                            "uncertain",
+                            null
+                          ]
+                        },
+                        "original_expression": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "citation_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "coverage": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": [
+                            "string",
+                            "number",
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "information_state": {
+                          "enum": [
+                            "unknown",
+                            "not_applicable",
+                            "unconfirmed",
+                            null
+                          ]
+                        },
+                        "precision": {
+                          "enum": [
+                            "day",
+                            "month",
+                            "year",
+                            "decade",
+                            "century",
+                            "range",
+                            "unknown",
+                            null
+                          ]
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "exact",
+                            "circa",
+                            "before",
+                            "after",
+                            "between",
+                            "uncertain",
+                            null
+                          ]
+                        },
+                        "original_expression": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "citation_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "transcription": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "type": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "value": {
+                          "type": [
+                            "string",
+                            "number",
+                            "boolean",
+                            "null"
+                          ]
+                        },
+                        "information_state": {
+                          "enum": [
+                            "unknown",
+                            "not_applicable",
+                            "unconfirmed",
+                            null
+                          ]
+                        },
+                        "precision": {
+                          "enum": [
+                            "day",
+                            "month",
+                            "year",
+                            "decade",
+                            "century",
+                            "range",
+                            "unknown",
+                            null
+                          ]
+                        },
+                        "qualifier": {
+                          "enum": [
+                            "exact",
+                            "circa",
+                            "before",
+                            "after",
+                            "between",
+                            "uncertain",
+                            null
+                          ]
+                        },
+                        "original_expression": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "citation_ids": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "value"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "images": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "filename": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "description": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "source": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "creator": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "date": {
+                    "anyOf": [
+                      {
+                        "type": [
+                          "string",
+                          "number",
+                          "boolean",
+                          "null"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "value": {
+                            "type": [
+                              "string",
+                              "number",
+                              "boolean",
+                              "null"
+                            ]
+                          },
+                          "information_state": {
+                            "enum": [
+                              "unknown",
+                              "not_applicable",
+                              "unconfirmed",
+                              null
+                            ]
+                          },
+                          "precision": {
+                            "enum": [
+                              "day",
+                              "month",
+                              "year",
+                              "decade",
+                              "century",
+                              "range",
+                              "unknown",
+                              null
+                            ]
+                          },
+                          "qualifier": {
+                            "enum": [
+                              "exact",
+                              "circa",
+                              "before",
+                              "after",
+                              "between",
+                              "uncertain",
+                              null
+                            ]
+                          },
+                          "original_expression": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "citation_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                            }
+                          }
+                        },
+                        "required": [
+                          "value"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                },
+                "required": [],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "deceased_or_estate",
+            "inventory_date",
+            "valuers",
+            "items",
+            "original_units_and_currency",
+            "gross_or_net_value",
+            "coverage",
+            "transcription",
+            "images"
+          ],
+          "additionalProperties": false
+        },
+        "website": {
+          "properties": {
+            "template_id": {
+              "const": "T16-C4"
+            },
+            "intended_collection": {
+              "const": "/archives/records/probate/"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

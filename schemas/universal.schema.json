@@ -1,0 +1,1495 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/schemas/universal.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "record": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+        },
+        "type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "alternative_titles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "collection": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "template": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "template_version": {
+          "const": "1.0"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "date_created": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "last_updated": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "title",
+        "alternative_titles",
+        "collection",
+        "template",
+        "template_version",
+        "revision",
+        "date_created",
+        "last_updated"
+      ],
+      "additionalProperties": false
+    },
+    "status": {
+      "type": "object",
+      "properties": {
+        "record": {
+          "enum": [
+            "draft",
+            "active",
+            "superseded",
+            "withdrawn"
+          ]
+        },
+        "acquisition": {
+          "enum": [
+            "not_assessed",
+            "identified",
+            "located",
+            "requested",
+            "partially_acquired",
+            "acquired",
+            "unavailable",
+            "not_applicable"
+          ]
+        },
+        "cataloguing": {
+          "enum": [
+            "not_started",
+            "in_progress",
+            "recorded",
+            "reviewed",
+            "not_applicable"
+          ]
+        },
+        "examination": {
+          "enum": [
+            "not_started",
+            "preliminary",
+            "partial",
+            "complete",
+            "not_applicable"
+          ]
+        },
+        "research": {
+          "enum": [
+            "not_started",
+            "in_progress",
+            "pending_evidence",
+            "reviewed",
+            "complete",
+            "not_applicable"
+          ]
+        },
+        "website": {
+          "enum": [
+            "not_assessed",
+            "pending",
+            "ready",
+            "published",
+            "update_required",
+            "withdrawn",
+            "not_applicable"
+          ]
+        }
+      },
+      "required": [
+        "record",
+        "acquisition",
+        "cataloguing",
+        "examination",
+        "research",
+        "website"
+      ],
+      "additionalProperties": false
+    },
+    "particulars": {
+      "type": "object"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^SRC-(?!0+$)[0-9]{3,}$"
+          },
+          "title": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "creator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "repository": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "collection": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "repository_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "edition": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_form": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "original_filename": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "acquired_form": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "provenance": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "dependence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "record_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+          },
+          "digital_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "date_accessed": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "acquisition_status": {
+            "enum": [
+              "not_assessed",
+              "identified",
+              "located",
+              "requested",
+              "partially_acquired",
+              "acquired",
+              "unavailable",
+              "not_applicable"
+            ]
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "acquisition_status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^SRC-(?!0+$)[0-9]{3,}$"
+          },
+          "printed_pages": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "digital_pages": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "folio": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "entry": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "section": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "other_locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "full_citation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "short_citation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "source_id"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "assertions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^AST-(?!0+$)[0-9]{3,}$"
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "classification": {
+            "enum": [
+              "verified_information",
+              "documented_source_assertion",
+              "published_historical_account",
+              "historical_tradition",
+              "proposed_identification",
+              "unconfirmed_information",
+              "conflicting_evidence",
+              "unknown_information"
+            ]
+          },
+          "verification_status": {
+            "enum": [
+              "verified",
+              "unconfirmed",
+              "conflicting",
+              "unknown",
+              "not_assessed",
+              "not_applicable"
+            ]
+          },
+          "citation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+            }
+          },
+          "related_record_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+            }
+          },
+          "conflicting_assertion_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "original_wording": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "transcription": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "translation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "interpretation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "statement",
+          "classification",
+          "verification_status",
+          "citation_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^REL-(?!0+$)[0-9]{3,}$"
+          },
+          "relationship_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_record_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+          },
+          "target_label": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_status": {
+            "enum": [
+              "verified",
+              "unconfirmed",
+              "conflicting",
+              "unknown",
+              "not_assessed",
+              "not_applicable"
+            ]
+          },
+          "citation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+            }
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "relationship_type",
+          "evidence_status",
+          "citation_ids"
+        ],
+        "additionalProperties": false,
+        "anyOf": [
+          {
+            "required": [
+              "target_record_id"
+            ],
+            "properties": {
+              "target_record_id": {
+                "type": "string"
+              }
+            }
+          },
+          {
+            "required": [
+              "target_label"
+            ],
+            "properties": {
+              "target_label": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        ]
+      }
+    },
+    "subjects": {
+      "type": "object",
+      "properties": {
+        "individuals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "families": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "surnames": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "places": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "estates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "periods": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "organisations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "heraldry": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "individuals",
+        "families",
+        "surnames",
+        "places",
+        "estates",
+        "events",
+        "periods",
+        "organisations",
+        "heraldry",
+        "topics"
+      ],
+      "additionalProperties": false
+    },
+    "discovered_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^DSC-(?!0+$)[0-9]{3,}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "creator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "repository": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "collection": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "repository_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "relevance": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": [
+                  "string",
+                  "number",
+                  "boolean",
+                  "null"
+                ]
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "value": {
+                    "type": [
+                      "string",
+                      "number",
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "information_state": {
+                    "enum": [
+                      "unknown",
+                      "not_applicable",
+                      "unconfirmed",
+                      null
+                    ]
+                  },
+                  "precision": {
+                    "enum": [
+                      "day",
+                      "month",
+                      "year",
+                      "decade",
+                      "century",
+                      "range",
+                      "unknown",
+                      null
+                    ]
+                  },
+                  "qualifier": {
+                    "enum": [
+                      "exact",
+                      "circa",
+                      "before",
+                      "after",
+                      "between",
+                      "uncertain",
+                      null
+                    ]
+                  },
+                  "original_expression": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "citation_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                    }
+                  }
+                },
+                "required": [
+                  "value"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "citation_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+            }
+          },
+          "digital_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "acquisition_status": {
+            "enum": [
+              "not_assessed",
+              "identified",
+              "located",
+              "requested",
+              "partially_acquired",
+              "acquired",
+              "unavailable",
+              "not_applicable"
+            ]
+          },
+          "record_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "acquisition_status",
+          "citation_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "research": {
+      "type": "object",
+      "properties": {
+        "examination": {
+          "type": "object",
+          "properties": {
+            "date": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "format": "date"
+            },
+            "scope": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "source_version": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "sections_examined": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "outstanding_sections": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "date",
+            "scope",
+            "source_version",
+            "sections_examined",
+            "outstanding_sections"
+          ],
+          "additionalProperties": false
+        },
+        "assessment": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "conflicting_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "unconfirmed_information": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "questions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^RQ-(?!0+$)[0-9]{3,}$"
+              },
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "enum": [
+                  "not_started",
+                  "in_progress",
+                  "pending_evidence",
+                  "reviewed",
+                  "complete",
+                  "not_applicable"
+                ]
+              },
+              "citation_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^CIT-(?!0+$)[0-9]{3,}$"
+                }
+              },
+              "related_record_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+                }
+              },
+              "evidence_required": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "findings": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "notes": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "question",
+              "status"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "opportunities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "related_investigations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^HOC-RA-(?!000000)[0-9]{6}$"
+          }
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "examination",
+        "assessment",
+        "limitations",
+        "conflicting_evidence",
+        "unconfirmed_information",
+        "questions",
+        "opportunities",
+        "related_investigations",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "rights": {
+      "type": "object",
+      "properties": {
+        "access_classification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "copyright_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rights_holder": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "licence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publication_permissions": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publication_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "assessment_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "supporting_references": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "access_classification",
+        "copyright_status",
+        "rights_holder",
+        "licence",
+        "publication_permissions",
+        "publication_restrictions",
+        "assessment_date",
+        "supporting_references"
+      ],
+      "additionalProperties": false
+    },
+    "website": {
+      "type": "object",
+      "properties": {
+        "template_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "intended_collection": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "urls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "date_implemented": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "last_website_revision": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "implemented_record_revision": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "template_id",
+        "intended_collection",
+        "urls",
+        "date_implemented",
+        "last_website_revision",
+        "implemented_record_revision",
+        "notes"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "record",
+    "status",
+    "particulars",
+    "sources",
+    "citations",
+    "assertions",
+    "relationships",
+    "subjects",
+    "discovered_sources",
+    "research",
+    "rights",
+    "website"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "properties": {
+              "record": {
+                "const": "active"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "record": {
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "collection": {
+                "type": "string",
+                "minLength": 1
+              },
+              "template": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date_created": {
+                "type": "string",
+                "minLength": 1
+              },
+              "last_updated": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "properties": {
+              "website": {
+                "const": "published"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "website": {
+            "properties": {
+              "urls": {
+                "minItems": 1
+              },
+              "date_implemented": {
+                "type": "string"
+              },
+              "implemented_record_revision": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
