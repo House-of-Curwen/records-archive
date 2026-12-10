@@ -40,5 +40,7 @@ def main():
         if args.check:
             if not p.exists() or p.read_text(encoding='utf-8')!=value: raise ValueError('Stale generated register: '+name)
         else: p.write_text(value,encoding='utf-8')
+    from generate_indexes import generate
+    generate(ROOT, args.check)
     print(f'{len(sources)} source records; {len(locator)} locator entries'); return 0
 if __name__=='__main__': sys.exit(main())
