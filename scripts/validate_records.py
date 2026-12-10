@@ -23,7 +23,7 @@ def main():
     registry=Registry()
     for s in schemas.values():
         Draft202012Validator.check_schema(s); registry=registry.with_resource(s['$id'],Resource.from_contents(s))
-    entries=json.loads((ROOT/'templates/template-register.json').read_text())['templates']; types={t['record_type']:t for t in entries}; errors=[]; records={}; refs=[]
+    entries=json.loads((ROOT/'templates/template-register.json').read_text())['templates']; types={t['record_type']:t for t in entries}; errors=[]; records={}; refs=[]; assertion_refs=[]
     paths=[(ROOT/t['template_path'],t,True) for t in entries]+[(ROOT/'templates/universal-template.md',None,True)]
     paths += [(p,None,False) for p in (ROOT/'records').rglob('*.md') if p.name!='README.md']
     for p,t,template in paths:
@@ -43,6 +43,13 @@ def main():
             if len(local)!=len(set(local)): raise ValueError('Duplicate local identifier')
             for c in d['citations']:
                 if c['source_id'] not in sources: raise ValueError('Unresolved citation source '+c['source_id'])
+            if d['status']['acquisition'] in ('acquired','partially_acquired') and not any(x['acquisition_status'] in ('acquired','partially_acquired') for x in d['sources']): raise ValueError('Acquisition requires supporting acquired source')
+            if d['status']['examination'] in ('preliminary','partial','complete') and not (d['research']['examination']['scope'] or '').strip(): raise ValueError('Examination requires scope')
+            revision=d['website']['implemented_record_revision']
+            if revision is not None and revision>d['record']['revision']: raise ValueError('Website revision exceeds record revision')
+            for a in d['assertions']:
+                if (a['verification_status']=='verified' or a['classification']=='verified_information') and not a['citation_ids']: raise ValueError('Verified assertion requires citation')
+                for ref in a.get('conflicting_assertion_refs',[]): assertion_refs.append((rid,ref))
             def walk(x):
                 if isinstance(x,dict):
                     for k,v in x.items():
@@ -56,6 +63,10 @@ def main():
         except Exception as e: errors.append(f'{p.relative_to(ROOT)}: {e}')
     for origin,target in refs:
         if target not in records: errors.append(f'{origin}: unresolved record reference {target}')
+    for origin,ref in assertion_refs:
+        target,sep,component=ref.partition('#')
+        if not sep: target,component=origin,ref
+        if target not in records or component not in {a['id'] for a in records[target]['assertions']}: errors.append(f'{origin}: unresolved assertion reference {ref}')
     if errors: print('\n'.join(errors),file=sys.stderr); return 1
     print(f'Validated {len(entries)} specialist templates, universal template and {len(records)} records'); return 0
 if __name__=='__main__': sys.exit(main())

@@ -15,8 +15,11 @@ def generate(root, check=False):
             for entry in entries:
                 name={'individuals':'individual-index','families':'family-index','surnames':'surname-index','places':'place-index','estates':'estate-index'}.get(category,'subject-index')
                 add(name,{'category':category,'reference':entry})
-        for entry in d['discovered_sources']: add('source-discovery-index',entry)
-        if s['acquisition'] in ('not_assessed','identified','located','requested','partially_acquired','unavailable'): add('acquisition-index',{'status':s['acquisition']})
+        for entry in d['discovered_sources']:
+            add('source-discovery-index',entry)
+            if entry['acquisition_status'] in ('not_assessed','identified','located','requested','partially_acquired','unavailable'):
+                add('acquisition-index',{'kind':'discovered_source','discovered_source_id':entry['id'],'title':entry['title'],'status':entry['acquisition_status'],'record_id':entry.get('record_id')})
+        if s['acquisition'] in ('not_assessed','identified','located','requested','partially_acquired','unavailable'): add('acquisition-index',{'kind':'record','status':s['acquisition']})
         if s['examination'] in ('not_started','preliminary','partial'): add('examination-index',{'status':s['examination'],'scope':d['research']['examination']})
         for entry in d['research']['questions']: add('research-index',{'kind':'question','entry':entry})
         for entry in d['research']['opportunities']: add('research-index',{'kind':'opportunity','entry':entry})
