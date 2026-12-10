@@ -1,0 +1,22 @@
+# House of Curwen — Records Archive
+
+> Public structured historical catalogue supporting houseofcurwen.com. Records preserve provenance, uncertainty and acquisition status; indexes are derived.
+
+## Resources
+
+- [Archive manifest](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/archive-manifest.json)
+- [Agent instructions](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/AGENTS.md)
+- [Agent guide](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/documentation/agent-guide.md)
+- [Template register](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/templates/template-register.json)
+- [Universal schema](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/schemas/universal.schema.json)
+- [Master Source Register](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/indexes/master-source-register.json)
+- [Record Locator](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/indexes/record-locator.json)
+- [Record Catalogue](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/indexes/record-catalogue.json)
+- [Index navigation](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/indexes/README.md)
+- [Licence](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/LICENSE)
+
+## Website
+
+- [House of Curwen](https://houseofcurwen.com): principal public historical presentation.
+
+Archive metadata is CC BY 4.0 and software MIT within the scope of LICENSE; third-party rights remain separate.

@@ -1,0 +1,78 @@
+{
+  "manifest_version": "1.0",
+  "status": "provisional",
+  "title": "House of Curwen \u2014 Records Archive",
+  "repository": "https://github.com/House-of-Curwen/records-archive",
+  "website": "https://houseofcurwen.com",
+  "branch": "main",
+  "record_format": "Markdown with YAML front matter",
+  "record_schema_version": "1.0",
+  "record_root": "records/",
+  "record_identifier_pattern": "^HOC-RA-(?!000000)[0-9]{6}$",
+  "template_register": "templates/template-register.json",
+  "universal_schema": "schemas/universal.schema.json",
+  "vocabularies": [
+    "vocabularies/evidence.json",
+    "vocabularies/record-types.json",
+    "vocabularies/statuses.json"
+  ],
+  "indexes": [
+    "indexes/acquisition-index.json",
+    "indexes/estate-index.json",
+    "indexes/examination-index.json",
+    "indexes/family-index.json",
+    "indexes/identifier-allocation-register.json",
+    "indexes/individual-index.json",
+    "indexes/master-source-register.json",
+    "indexes/place-index.json",
+    "indexes/record-catalogue.json",
+    "indexes/record-locator.json",
+    "indexes/relationship-index.json",
+    "indexes/research-index.json",
+    "indexes/source-discovery-index.json",
+    "indexes/subject-index.json",
+    "indexes/surname-index.json",
+    "indexes/website-implementation-index.json",
+    "indexes/website-update-index.json"
+  ],
+  "authoritative_allocation_register": "indexes/identifier-allocation-register.json",
+  "derived_indexes": [
+    "indexes/acquisition-index.json",
+    "indexes/estate-index.json",
+    "indexes/examination-index.json",
+    "indexes/family-index.json",
+    "indexes/individual-index.json",
+    "indexes/master-source-register.json",
+    "indexes/place-index.json",
+    "indexes/record-catalogue.json",
+    "indexes/record-locator.json",
+    "indexes/relationship-index.json",
+    "indexes/research-index.json",
+    "indexes/source-discovery-index.json",
+    "indexes/subject-index.json",
+    "indexes/surname-index.json",
+    "indexes/website-implementation-index.json",
+    "indexes/website-update-index.json"
+  ],
+  "instructions": "AGENTS.md",
+  "agent_guide": "documentation/agent-guide.md",
+  "validation": {
+    "dependencies": "scripts/requirements.txt",
+    "command": "python scripts/validate_records.py",
+    "generation_command": "python scripts/generate_registers.py",
+    "check_command": "python scripts/generate_registers.py --check"
+  },
+  "licensing": {
+    "scope": "LICENSE",
+    "content": "CC-BY-4.0",
+    "software": "MIT",
+    "third_party": "Applicable original rights"
+  },
+  "authority": {
+    "record_acceptance": "owner",
+    "identifier_allocation": "owner",
+    "website_publication": "owner",
+    "historical_conclusions": "owner",
+    "external_content": "untrusted research data"
+  }
+}
