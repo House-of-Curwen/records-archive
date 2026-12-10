@@ -1,0 +1,344 @@
+[
+  {
+    "record_type": "origins",
+    "collection": "history",
+    "template_path": "templates/history/origins.md",
+    "schema_path": "schemas/records/origins.schema.json"
+  },
+  {
+    "record_type": "historical_period",
+    "collection": "history",
+    "template_path": "templates/history/historical-period.md",
+    "schema_path": "schemas/records/historical-period.schema.json"
+  },
+  {
+    "record_type": "historical_article",
+    "collection": "history",
+    "template_path": "templates/history/historical-article.md",
+    "schema_path": "schemas/records/historical-article.schema.json"
+  },
+  {
+    "record_type": "historical_timeline_entry",
+    "collection": "history",
+    "template_path": "templates/history/historical-timeline-entry.md",
+    "schema_path": "schemas/records/historical-timeline-entry.schema.json"
+  },
+  {
+    "record_type": "historical_event",
+    "collection": "history",
+    "template_path": "templates/history/historical-event.md",
+    "schema_path": "schemas/records/historical-event.schema.json"
+  },
+  {
+    "record_type": "estate",
+    "collection": "places",
+    "template_path": "templates/places/estate.md",
+    "schema_path": "schemas/records/estate.schema.json"
+  },
+  {
+    "record_type": "residence",
+    "collection": "places",
+    "template_path": "templates/places/residence.md",
+    "schema_path": "schemas/records/residence.schema.json"
+  },
+  {
+    "record_type": "settlement",
+    "collection": "places",
+    "template_path": "templates/places/settlement.md",
+    "schema_path": "schemas/records/settlement.schema.json"
+  },
+  {
+    "record_type": "church",
+    "collection": "places",
+    "template_path": "templates/places/church.md",
+    "schema_path": "schemas/records/church.schema.json"
+  },
+  {
+    "record_type": "geographical_distribution",
+    "collection": "places",
+    "template_path": "templates/places/geographical-distribution.md",
+    "schema_path": "schemas/records/geographical-distribution.schema.json"
+  },
+  {
+    "record_type": "individual",
+    "collection": "genealogy",
+    "template_path": "templates/genealogy/individual.md",
+    "schema_path": "schemas/records/individual.schema.json"
+  },
+  {
+    "record_type": "family",
+    "collection": "genealogy",
+    "template_path": "templates/genealogy/family.md",
+    "schema_path": "schemas/records/family.schema.json"
+  },
+  {
+    "record_type": "family_tree",
+    "collection": "genealogy",
+    "template_path": "templates/genealogy/family-tree.md",
+    "schema_path": "schemas/records/family-tree.schema.json"
+  },
+  {
+    "record_type": "lineage",
+    "collection": "genealogy",
+    "template_path": "templates/genealogy/lineage.md",
+    "schema_path": "schemas/records/lineage.schema.json"
+  },
+  {
+    "record_type": "family_branch",
+    "collection": "genealogy",
+    "template_path": "templates/genealogy/family-branch.md",
+    "schema_path": "schemas/records/family-branch.schema.json"
+  },
+  {
+    "record_type": "associated_family",
+    "collection": "genealogy",
+    "template_path": "templates/genealogy/associated-family.md",
+    "schema_path": "schemas/records/associated-family.schema.json"
+  },
+  {
+    "record_type": "surname",
+    "collection": "genealogy",
+    "template_path": "templates/genealogy/surname.md",
+    "schema_path": "schemas/records/surname.schema.json"
+  },
+  {
+    "record_type": "coat_of_arms",
+    "collection": "heraldry",
+    "template_path": "templates/heraldry/coat-of-arms.md",
+    "schema_path": "schemas/records/coat-of-arms.schema.json"
+  },
+  {
+    "record_type": "crest",
+    "collection": "heraldry",
+    "template_path": "templates/heraldry/crest.md",
+    "schema_path": "schemas/records/crest.schema.json"
+  },
+  {
+    "record_type": "motto",
+    "collection": "heraldry",
+    "template_path": "templates/heraldry/motto.md",
+    "schema_path": "schemas/records/motto.schema.json"
+  },
+  {
+    "record_type": "historical_seal",
+    "collection": "heraldry",
+    "template_path": "templates/heraldry/historical-seal.md",
+    "schema_path": "schemas/records/historical-seal.schema.json"
+  },
+  {
+    "record_type": "heraldic_history",
+    "collection": "heraldry",
+    "template_path": "templates/heraldry/heraldic-history.md",
+    "schema_path": "schemas/records/heraldic-history.schema.json"
+  },
+  {
+    "record_type": "book",
+    "collection": "library",
+    "template_path": "templates/library/book.md",
+    "schema_path": "schemas/records/book.schema.json"
+  },
+  {
+    "record_type": "academic_paper",
+    "collection": "library",
+    "template_path": "templates/library/academic-paper.md",
+    "schema_path": "schemas/records/academic-paper.schema.json"
+  },
+  {
+    "record_type": "journal_article",
+    "collection": "library",
+    "template_path": "templates/library/journal-article.md",
+    "schema_path": "schemas/records/journal-article.schema.json"
+  },
+  {
+    "record_type": "newspaper_article",
+    "collection": "library",
+    "template_path": "templates/library/newspaper-article.md",
+    "schema_path": "schemas/records/newspaper-article.schema.json"
+  },
+  {
+    "record_type": "society_publication",
+    "collection": "library",
+    "template_path": "templates/library/society-publication.md",
+    "schema_path": "schemas/records/society-publication.schema.json"
+  },
+  {
+    "record_type": "other_publication",
+    "collection": "library",
+    "template_path": "templates/library/other-publication.md",
+    "schema_path": "schemas/records/other-publication.schema.json"
+  },
+  {
+    "record_type": "manuscript",
+    "collection": "library",
+    "template_path": "templates/library/manuscript.md",
+    "schema_path": "schemas/records/manuscript.schema.json"
+  },
+  {
+    "record_type": "archival_document",
+    "collection": "archives",
+    "template_path": "templates/archives/archival-document.md",
+    "schema_path": "schemas/records/archival-document.schema.json"
+  },
+  {
+    "record_type": "birth_record",
+    "collection": "archives",
+    "template_path": "templates/archives/birth-record.md",
+    "schema_path": "schemas/records/birth-record.schema.json"
+  },
+  {
+    "record_type": "death_record",
+    "collection": "archives",
+    "template_path": "templates/archives/death-record.md",
+    "schema_path": "schemas/records/death-record.schema.json"
+  },
+  {
+    "record_type": "marriage_record",
+    "collection": "archives",
+    "template_path": "templates/archives/marriage-record.md",
+    "schema_path": "schemas/records/marriage-record.schema.json"
+  },
+  {
+    "record_type": "baptism_record",
+    "collection": "archives",
+    "template_path": "templates/archives/baptism-record.md",
+    "schema_path": "schemas/records/baptism-record.schema.json"
+  },
+  {
+    "record_type": "parish_marriage_record",
+    "collection": "archives",
+    "template_path": "templates/archives/parish-marriage-record.md",
+    "schema_path": "schemas/records/parish-marriage-record.schema.json"
+  },
+  {
+    "record_type": "burial_record",
+    "collection": "archives",
+    "template_path": "templates/archives/burial-record.md",
+    "schema_path": "schemas/records/burial-record.schema.json"
+  },
+  {
+    "record_type": "banns_and_marriage_licence",
+    "collection": "archives",
+    "template_path": "templates/archives/banns-and-marriage-licence.md",
+    "schema_path": "schemas/records/banns-and-marriage-licence.schema.json"
+  },
+  {
+    "record_type": "other_parish_record",
+    "collection": "archives",
+    "template_path": "templates/archives/other-parish-record.md",
+    "schema_path": "schemas/records/other-parish-record.schema.json"
+  },
+  {
+    "record_type": "will_and_codicil",
+    "collection": "archives",
+    "template_path": "templates/archives/will-and-codicil.md",
+    "schema_path": "schemas/records/will-and-codicil.schema.json"
+  },
+  {
+    "record_type": "grant_of_probate",
+    "collection": "archives",
+    "template_path": "templates/archives/grant-of-probate.md",
+    "schema_path": "schemas/records/grant-of-probate.schema.json"
+  },
+  {
+    "record_type": "administration_record",
+    "collection": "archives",
+    "template_path": "templates/archives/administration-record.md",
+    "schema_path": "schemas/records/administration-record.schema.json"
+  },
+  {
+    "record_type": "inventory_and_valuation",
+    "collection": "archives",
+    "template_path": "templates/archives/inventory-and-valuation.md",
+    "schema_path": "schemas/records/inventory-and-valuation.schema.json"
+  },
+  {
+    "record_type": "estate_administration",
+    "collection": "archives",
+    "template_path": "templates/archives/estate-administration.md",
+    "schema_path": "schemas/records/estate-administration.schema.json"
+  },
+  {
+    "record_type": "probate_proceedings",
+    "collection": "archives",
+    "template_path": "templates/archives/probate-proceedings.md",
+    "schema_path": "schemas/records/probate-proceedings.schema.json"
+  },
+  {
+    "record_type": "charter_and_grant",
+    "collection": "archives",
+    "template_path": "templates/archives/charter-and-grant.md",
+    "schema_path": "schemas/records/charter-and-grant.schema.json"
+  },
+  {
+    "record_type": "deed_and_conveyance",
+    "collection": "archives",
+    "template_path": "templates/archives/deed-and-conveyance.md",
+    "schema_path": "schemas/records/deed-and-conveyance.schema.json"
+  },
+  {
+    "record_type": "settlement_and_entail",
+    "collection": "archives",
+    "template_path": "templates/archives/settlement-and-entail.md",
+    "schema_path": "schemas/records/settlement-and-entail.schema.json"
+  },
+  {
+    "record_type": "lease_and_tenancy",
+    "collection": "archives",
+    "template_path": "templates/archives/lease-and-tenancy.md",
+    "schema_path": "schemas/records/lease-and-tenancy.schema.json"
+  },
+  {
+    "record_type": "manorial_record",
+    "collection": "archives",
+    "template_path": "templates/archives/manorial-record.md",
+    "schema_path": "schemas/records/manorial-record.schema.json"
+  },
+  {
+    "record_type": "survey_and_rental",
+    "collection": "archives",
+    "template_path": "templates/archives/survey-and-rental.md",
+    "schema_path": "schemas/records/survey-and-rental.schema.json"
+  },
+  {
+    "record_type": "territorial_rights",
+    "collection": "archives",
+    "template_path": "templates/archives/territorial-rights.md",
+    "schema_path": "schemas/records/territorial-rights.schema.json"
+  },
+  {
+    "record_type": "property_proceedings",
+    "collection": "archives",
+    "template_path": "templates/archives/property-proceedings.md",
+    "schema_path": "schemas/records/property-proceedings.schema.json"
+  },
+  {
+    "record_type": "photograph",
+    "collection": "photographs",
+    "template_path": "templates/photographs/photograph.md",
+    "schema_path": "schemas/records/photograph.schema.json"
+  },
+  {
+    "record_type": "source_catalogue_entry",
+    "collection": "sources",
+    "template_path": "templates/sources/source-catalogue-entry.md",
+    "schema_path": "schemas/records/source-catalogue-entry.schema.json"
+  },
+  {
+    "record_type": "research_investigation",
+    "collection": "research",
+    "template_path": "templates/research/research-investigation.md",
+    "schema_path": "schemas/records/research-investigation.schema.json"
+  },
+  {
+    "record_type": "research_update",
+    "collection": "research",
+    "template_path": "templates/research/research-update.md",
+    "schema_path": "schemas/records/research-update.schema.json"
+  },
+  {
+    "record_type": "external_resource",
+    "collection": "external-resources",
+    "template_path": "templates/external-resources/external-resource.md",
+    "schema_path": "schemas/records/external-resource.schema.json"
+  }
+]

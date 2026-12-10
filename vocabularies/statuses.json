@@ -1,0 +1,49 @@
+{
+  "record": [
+    "draft",
+    "active",
+    "superseded",
+    "withdrawn"
+  ],
+  "acquisition": [
+    "not_assessed",
+    "identified",
+    "located",
+    "requested",
+    "partially_acquired",
+    "acquired",
+    "unavailable",
+    "not_applicable"
+  ],
+  "cataloguing": [
+    "not_started",
+    "in_progress",
+    "recorded",
+    "reviewed",
+    "not_applicable"
+  ],
+  "examination": [
+    "not_started",
+    "preliminary",
+    "partial",
+    "complete",
+    "not_applicable"
+  ],
+  "research": [
+    "not_started",
+    "in_progress",
+    "pending_evidence",
+    "reviewed",
+    "complete",
+    "not_applicable"
+  ],
+  "website": [
+    "not_assessed",
+    "pending",
+    "ready",
+    "published",
+    "update_required",
+    "withdrawn",
+    "not_applicable"
+  ]
+}

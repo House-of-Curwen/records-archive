@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "schema_status": "pending",
+  "schema_status": "provisional",
   "templates": [
     {
       "record_type": "origins",

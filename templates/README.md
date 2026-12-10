@@ -1,10 +1,10 @@
 # Record templates
 
-Provisional conversion of Research Record System v1.0. Use the register to select a specialist template. Copy it; never edit the master to create a record. Keep the identifier null until owner allocation. All templates are drafts, not accepted records. Schema validation is pending RA08.
+Provisional conversion of Research Record System v1.0. Use the register to select a specialist template. Copy it; never edit the master to create a record. Keep the identifier null until owner allocation. All templates are drafts, not accepted records. Provisional schema validation is available; see ../schemas/README.md.
 
 ## Filling fields
 
-Null means not entered or researched. Empty arrays mean no entries recorded. For explicit uncertainty use a structured object with value, information_state (unknown, not_applicable, unconfirmed), and where appropriate precision, qualifier, original_expression and citation_ids. Preserve exact historical dates as strings. Specialist fields are initially null; use arrays for repeatable information and structured objects for dates or uncertain values. Final types will be established in RA08. Keep overlapping particulars and universal metadata consistent.
+Null means not entered or researched. Empty arrays mean no entries recorded. For explicit uncertainty use a structured object with value, information_state (unknown, not_applicable, unconfirmed), and where appropriate precision, qualifier, original_expression and citation_ids. Preserve exact historical dates as strings. Specialist fields are initially null; use arrays for repeatable information and structured objects for dates or uncertain values. Specialist fields use the provisional flexible value types described in the schema documentation. Keep overlapping particulars and universal metadata consistent.
 
 ## Repeatable components
 

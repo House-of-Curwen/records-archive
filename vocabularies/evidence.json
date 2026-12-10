@@ -1,0 +1,42 @@
+{
+  "assertion_classification": [
+    "verified_information",
+    "documented_source_assertion",
+    "published_historical_account",
+    "historical_tradition",
+    "proposed_identification",
+    "unconfirmed_information",
+    "conflicting_evidence",
+    "unknown_information"
+  ],
+  "information_state": [
+    "unknown",
+    "not_applicable",
+    "unconfirmed"
+  ],
+  "verification_status": [
+    "verified",
+    "unconfirmed",
+    "conflicting",
+    "unknown",
+    "not_assessed",
+    "not_applicable"
+  ],
+  "date_precision": [
+    "day",
+    "month",
+    "year",
+    "decade",
+    "century",
+    "range",
+    "unknown"
+  ],
+  "date_qualifier": [
+    "exact",
+    "circa",
+    "before",
+    "after",
+    "between",
+    "uncertain"
+  ]
+}
