@@ -1,4 +1,9 @@
 {
   "version": "1.0",
-  "allocations": []
+  "allocations": [
+    {
+      "id": "HOC-RA-000001",
+      "status": "assigned"
+    }
+  ]
 }
