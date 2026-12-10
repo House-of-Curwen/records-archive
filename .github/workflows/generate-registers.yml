@@ -23,7 +23,7 @@ jobs:
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add indexes/master-source-register.md indexes/master-source-register.json indexes/record-locator.json
+          git add indexes/master-source-register.md indexes/master-source-register.json indexes/record-locator.json indexes/record-catalogue.md indexes/record-catalogue.json indexes/individual-index.md indexes/individual-index.json indexes/family-index.md indexes/family-index.json indexes/surname-index.md indexes/surname-index.json indexes/place-index.md indexes/place-index.json indexes/estate-index.md indexes/estate-index.json indexes/subject-index.md indexes/subject-index.json indexes/source-discovery-index.md indexes/source-discovery-index.json indexes/acquisition-index.md indexes/acquisition-index.json indexes/examination-index.md indexes/examination-index.json indexes/research-index.md indexes/research-index.json indexes/relationship-index.md indexes/relationship-index.json indexes/website-implementation-index.md indexes/website-implementation-index.json indexes/website-update-index.md indexes/website-update-index.json
           if ! git diff --cached --quiet; then
             git commit -m 'Regenerate archive registers'
             git push origin HEAD:main
