@@ -4,7 +4,7 @@ Provisional conversion of Research Record System v1.0. Use the register to selec
 
 ## Filling fields
 
-Null means not entered or researched. Empty arrays mean no entries recorded. For explicit uncertainty use a structured object with value, information_state (unknown, not_applicable, unconfirmed), and where appropriate precision, qualifier, original_expression and citation_ids. Preserve exact historical dates as strings. Specialist fields are initially null; use arrays for repeatable information and structured objects for dates or uncertain values. Specialist fields use the provisional flexible value types described in the schema documentation. Keep overlapping particulars and universal metadata consistent.
+Null means not entered or researched. Empty arrays mean no entries recorded. For explicit uncertainty use a structured object with value, information_state (unknown, not_applicable, unconfirmed), and where appropriate precision, qualifier, original_expression and citation_ids. Preserve exact historical dates as strings. Specialist fields are initially null; use arrays for repeatable information and structured objects for dates or uncertain values. Specialist fields use the flexible value types described in the schema documentation. Keep overlapping particulars and universal metadata consistent.
 
 ## Repeatable components
 
@@ -103,4 +103,4 @@ particulars:
       date: null
 ```
 
-Use the same subject entry shape for all subject categories. Do not publish private paths, restricted images or confidential notes. Source-register eligibility is provisional and does not establish acquisition. See [field mapping](field-mapping-audit.md) and [template register](template-register.md).
+Use the same subject entry shape for all subject categories. Do not publish private paths, restricted images or confidential notes. Source-register eligibility does not establish acquisition. See [field mapping](field-mapping-audit.md) and [template register](template-register.md).

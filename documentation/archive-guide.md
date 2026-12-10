@@ -1,4 +1,11 @@
-# Archive User Guide — v1.0 (proposed)
+---
+version: "1.0"
+status: baseline_candidate
+last_updated: "2026-12-10"
+authority: House of Curwen
+---
+
+# Archive User Guide — v1.0 (baseline candidate)
 
 ## Authority and scope
 
@@ -27,3 +34,9 @@ Install `scripts/requirements.txt`. Run `python scripts/generate_registers.py --
 ## Limitations
 
 Flexible specialist fields require human semantic review. No automatic identity merging, identifier allocation, historical truth determination or rights clearance is provided. Visual and artistic template gaps require owner-directed extension. A private reporting contact remains to be designated by the owner.
+
+## Baseline transition and limitations
+
+Upon explicit owner acceptance, HOC-RA v1.0 replaces the original TXT Research Record System for archive record preparation and the original empty manual HOC-MSR for acquired-source indexing. Retain both offline as historical references. Website standards and HOC-WCIM remain separately authoritative. The live repository is the current record reference; a baseline ZIP is a dated fallback, not a live register.
+
+The candidate retains 57 specialist templates. Visual/artistic and institution-specific extensions require owner direction. Flexible field semantics, overlapping metadata, source identity, rights and historical accuracy require human review. Replacement references are logical, not HTTP redirects; historical allocation non-reuse depends on owner review. Discovered-source acquisition entries may overlap principal records. Concurrent pushes may require rerunning generation. Large-scale performance, exhaustive specialist semantics and multi-record replacement tests have not been established. A private reporting route remains an owner decision.

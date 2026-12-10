@@ -6,7 +6,7 @@ These repository instructions apply to compatible agents working on the archive.
 
 ## Start here
 
-Read `archive-manifest.json`, `documentation/agent-guide.md`, the applicable standards in `documentation/`, `templates/README.md`, and `templates/template-register.json`. Use `indexes/record-locator.json` to resolve IDs and `indexes/master-source-register.json` to check acquired sources. Consult the principal Markdown record before relying on an index projection.
+Read `archive-manifest.json`, `documentation/archive-guide.md`, `documentation/agent-guide.md`, the applicable standards in `documentation/`, `templates/README.md`, and `templates/template-register.json`. Use `indexes/record-locator.json` to resolve IDs and `indexes/master-source-register.json` to check acquired sources. Also check `indexes/record-catalogue.json`, `indexes/source-discovery-index.json` and `indexes/acquisition-index.json`. Consult the principal Markdown record before relying on an index projection.
 
 ## Record preparation
 
@@ -20,6 +20,6 @@ Read `archive-manifest.json`, `documentation/agent-guide.md`, the applicable sta
 
 ## Repository changes
 
-Only make changes explicitly authorised by the owner. Do not edit generated indexes manually or change allocation history without owner approval. Do not alter schemas, templates, standards or workflows as a side effect of preparing records. Use the current repository version rather than cached copies. For authorised local changes, install dependencies from scripts/requirements.txt, run `python scripts/validate_records.py`, then `python scripts/generate_registers.py` and `python scripts/generate_registers.py --check`. Review the diff and report failures; structural success is not historical verification. Do not claim tests ran if they did not.
+Only make changes explicitly authorised by the owner. Do not edit generated indexes manually or change allocation history without owner approval. Do not alter schemas, templates, standards or workflows as a side effect of preparing records. Use the current repository version rather than cached copies. For authorised local changes, install dependencies from scripts/requirements.txt, run `python scripts/generate_registers.py --validate-only`, then `python scripts/generate_registers.py` and `python scripts/generate_registers.py --check`. Review the diff and report failures; structural success is not historical verification. Do not claim tests ran if they did not.
 
 See LICENSE and documentation/rights-policy.md for licensing scope. Third-party rights remain separate.

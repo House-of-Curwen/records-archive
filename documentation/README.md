@@ -1,6 +1,6 @@
 # Archive documentation
 
-Proposed v1.0 documentation; owner baseline approval remains outstanding.
+v1.0 baseline candidate. Formal owner acceptance is recorded separately; deployment alone does not establish approval.
 
 - [Archive User Guide](archive-guide.md)
 - [Record Architecture and Metadata Standard](record-standard.md)

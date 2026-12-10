@@ -4,6 +4,10 @@
 
 ## Resources
 
+- [Archive User Guide](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/documentation/archive-guide.md)
+- [Citation Standard](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/documentation/citation-standard.md)
+- [Acquisition Index](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/indexes/acquisition-index.json)
+
 - [Archive manifest](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/archive-manifest.json)
 - [Agent instructions](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/AGENTS.md)
 - [Agent guide](https://raw.githubusercontent.com/House-of-Curwen/records-archive/main/documentation/agent-guide.md)

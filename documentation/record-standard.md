@@ -5,7 +5,7 @@ title: Record Architecture and Metadata Standard
 version: "1.0"
 date_created: "2026-12-10"
 last_updated: "2026-12-10"
-status: provisional
+status: baseline_candidate
 authority: House of Curwen
 repository: https://github.com/House-of-Curwen/records-archive
 ---
@@ -16,7 +16,7 @@ repository: https://github.com/House-of-Curwen/records-archive
 
 **Document identifier:** HOC-RA-RS  
 **Version:** 1.0  
-**Status:** Provisional  
+**Status:** Baseline candidate — owner approval pending  
 
 ## 1. Purpose
 

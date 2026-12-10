@@ -5,7 +5,7 @@
 [![Website](https://img.shields.io/badge/Website-House%20of%20Curwen-253D52)](https://houseofcurwen.com)
 [![Archive](https://img.shields.io/badge/Archive-Public-356859)](https://github.com/House-of-Curwen/records-archive)
 [![Format](https://img.shields.io/badge/Format-Markdown%20%2B%20YAML-555555)](https://github.com/House-of-Curwen/records-archive)
-[![Status](https://img.shields.io/badge/Status-Under%20Establishment-C49A45)](https://github.com/House-of-Curwen/records-archive)
+[![Status](https://img.shields.io/badge/Status-v1.0%20Baseline%20Candidate-C49A45)](https://github.com/House-of-Curwen/records-archive)
 
 ## About
 
@@ -156,8 +156,7 @@ and derived indexes.
 | `scripts/` | Validation, indexing and maintenance utilities. |
 | `.github/` | Repository automation and contribution infrastructure. |
 
-The repository structure is being progressively implemented
-during the archive establishment phase.
+The repository structure is implemented. See the [Archive User Guide](documentation/archive-guide.md) and [documentation index](documentation/README.md).
 
 ## Record Architecture
 
@@ -348,17 +347,13 @@ identifiable supporting sources wherever possible.
 All proposed additions and amendments remain subject to
 review and acceptance by the archive maintainer.
 
-Formal contribution requirements will be established
-as part of the repository documentation.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Contribution Policy](documentation/contribution-policy.md).
 
 ## Archive Status
 
-The House of Curwen Records Archive is currently
-under establishment.
+The v1.0 baseline candidate is operational and awaits formal owner acceptance. See [CHANGELOG.md](CHANGELOG.md) for establishment history and [baseline notes](documentation/archive-guide.md#baseline-transition-and-limitations) for scope and limitations.
 
-Its documentation, record standards, templates,
-validation schemas, indexes and supporting infrastructure
-are being progressively developed and implemented.
+Start with the [Master Source Register](indexes/master-source-register.md), [Record Catalogue](indexes/record-catalogue.md), [Acquisition Index](indexes/acquisition-index.md), [index navigation](indexes/README.md) or [machine-readable manifest](archive-manifest.json).
 
 The absence of a record does not indicate that relevant
 historical material does not exist.

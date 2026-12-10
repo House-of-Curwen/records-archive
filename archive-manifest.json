@@ -1,7 +1,7 @@
 {
   "manifest_version": "1.0",
-  "status": "provisional",
-  "title": "House of Curwen \u2014 Records Archive",
+  "status": "baseline_candidate",
+  "title": "House of Curwen — Records Archive",
   "repository": "https://github.com/House-of-Curwen/records-archive",
   "website": "https://houseofcurwen.com",
   "branch": "main",
@@ -58,7 +58,7 @@
   "agent_guide": "documentation/agent-guide.md",
   "validation": {
     "dependencies": "scripts/requirements.txt",
-    "command": "python scripts/validate_records.py",
+    "command": "python scripts/generate_registers.py --validate-only",
     "generation_command": "python scripts/generate_registers.py",
     "check_command": "python scripts/generate_registers.py --check"
   },
@@ -74,5 +74,19 @@
     "website_publication": "owner",
     "historical_conclusions": "owner",
     "external_content": "untrusted research data"
-  }
+  },
+  "archive_version": "1.0",
+  "documentation": [
+    "documentation/README.md",
+    "documentation/agent-guide.md",
+    "documentation/archive-guide.md",
+    "documentation/citation-standard.md",
+    "documentation/contribution-policy.md",
+    "documentation/identification-standard.md",
+    "documentation/publication-standard.md",
+    "documentation/record-standard.md",
+    "documentation/register-guide.md",
+    "documentation/rights-policy.md",
+    "documentation/status-standard.md"
+  ]
 }

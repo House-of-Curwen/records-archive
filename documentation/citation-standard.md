@@ -1,4 +1,11 @@
-# Citation Standard — v1.0 (proposed)
+---
+version: "1.0"
+status: baseline_candidate
+last_updated: "2026-12-10"
+authority: House of Curwen
+---
+
+# Citation Standard — v1.0 (baseline candidate)
 
 Identify the actual consulted source in `sources` with a stable SRC identifier, provenance, edition or version, repository reference and source form where known. Do not cite an unexamined original as though consulted. Record external links and access dates only when established.
 
