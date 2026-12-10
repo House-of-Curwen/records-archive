@@ -1,4 +1,65 @@
 {
   "version": "1.0",
-  "entries": []
+  "entries": [
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "organisations",
+        "reference": {
+          "name": "Cumberland and Westmorland Antiquarian and Archaeological Society",
+          "citation_ids": [
+            "CIT-001"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "topics",
+        "reference": {
+          "name": "Historical pedigrees",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "topics",
+        "reference": {
+          "name": "Early Curwen ancestry",
+          "citation_ids": [
+            "CIT-003"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "topics",
+        "reference": {
+          "name": "Manorial history",
+          "citation_ids": [
+            "CIT-005"
+          ]
+        }
+      }
+    }
+  ]
 }

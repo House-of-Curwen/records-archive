@@ -1,4 +1,33 @@
 {
   "version": "1.0",
-  "sources": []
+  "sources": [
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "record_type": "book",
+      "collection": "library",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_status": "active",
+      "acquisition_status": "acquired",
+      "creator": "W. Jackson, F.S.A.",
+      "edition": "Separately printed reprint",
+      "date": {
+        "value": null,
+        "information_state": "unknown"
+      },
+      "source_details": [
+        {
+          "title": "The Curwens of Workington Hall and Kindred Families",
+          "creator": "W. Jackson, F.S.A.",
+          "repository": "Internet Archive",
+          "collection": null,
+          "repository_reference": "curwensofworkin00jack",
+          "digital_url": "https://archive.org/details/curwensofworkin00jack",
+          "acquired_form": "PDF",
+          "acquisition_status": "acquired"
+        }
+      ],
+      "website_urls": []
+    }
+  ]
 }

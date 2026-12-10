@@ -1,4 +1,35 @@
 {
   "version": "1.0",
-  "entries": []
+  "entries": [
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "estates",
+        "reference": {
+          "name": "Camerton",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "estates",
+        "reference": {
+          "name": "Workington Hall",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    }
+  ]
 }

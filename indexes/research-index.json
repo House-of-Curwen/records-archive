@@ -1,4 +1,51 @@
 {
   "version": "1.0",
-  "entries": []
+  "entries": [
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "kind": "opportunity",
+        "entry": "Locate the 1789 pedigree and Dale pedigree; examine remaining text for precise source references."
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "kind": "question",
+        "entry": {
+          "id": "RQ-001",
+          "question": "What is the publication year of the reprint and the original Transactions volume and pagination?",
+          "status": "not_started",
+          "citation_ids": [
+            "CIT-001",
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "kind": "question",
+        "entry": {
+          "id": "RQ-002",
+          "question": "Where are the pedigrees described by Jackson now held?",
+          "status": "not_started",
+          "citation_ids": [
+            "CIT-002",
+            "CIT-003"
+          ]
+        }
+      }
+    }
+  ]
 }

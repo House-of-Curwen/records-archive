@@ -1,4 +1,20 @@
 {
   "version": "1.0",
-  "entries": []
+  "entries": [
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "surnames",
+        "reference": {
+          "name": "Curwen",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    }
+  ]
 }

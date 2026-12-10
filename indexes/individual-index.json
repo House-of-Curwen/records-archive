@@ -1,4 +1,215 @@
 {
   "version": "1.0",
-  "entries": []
+  "entries": [
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "W. Jackson",
+          "citation_ids": [
+            "CIT-001"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "Henry Fraser Curwen",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "James Green",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "John Atkinson",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "John Charles Burke",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "R. S. Ferguson",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "Robert Dale",
+          "citation_ids": [
+            "CIT-002"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "Ivo de Tailbois",
+          "citation_ids": [
+            "CIT-003"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "John Atkinson of Carlisle",
+          "citation_ids": [
+            "CIT-003"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "John Hodgson Hinde",
+          "citation_ids": [
+            "CIT-003"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "Gospatrick",
+          "citation_ids": [
+            "CIT-004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "Gunilda",
+          "citation_ids": [
+            "CIT-004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "Ketel",
+          "citation_ids": [
+            "CIT-004"
+          ]
+        }
+      }
+    },
+    {
+      "id": "HOC-RA-000001",
+      "title": "The Curwens of Workington Hall and Kindred Families",
+      "path": "records/library/HOC-RA-000001.md",
+      "record_type": "book",
+      "detail": {
+        "category": "individuals",
+        "reference": {
+          "name": "Orme",
+          "citation_ids": [
+            "CIT-004"
+          ]
+        }
+      }
+    }
+  ]
 }
