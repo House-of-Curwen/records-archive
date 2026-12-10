@@ -1,15 +1,15 @@
 ---
 version: "1.0"
-status: baseline_candidate
+status: approved
 last_updated: "2026-12-10"
 authority: House of Curwen
 ---
 
-# Archive User Guide — v1.0 (baseline candidate)
+# Archive User Guide — v1.0 (approved baseline)
 
 ## Authority and scope
 
-The owner approves standards, allocations, record acceptance, purchases and publication. The Records Archive stores public structured metadata and narrative, not original historical files. The website is the principal publication destination. Existing approved Research Record System and website requirements remain authoritative until the owner approves their replacement. Resolve conflicts with the owner; do not invent templates or historical conclusions.
+The owner approves standards, allocations, record acceptance, purchases and publication. The Records Archive stores public structured metadata and narrative, not original historical files. The website is the principal publication destination. HOC-RA v1.0 supersedes the original Research Record System for archive record preparation; existing approved website requirements remain authoritative. Resolve conflicts with the owner; do not invent templates or historical conclusions.
 
 ## Acquisition workflow
 
@@ -37,6 +37,6 @@ Flexible specialist fields require human semantic review. No automatic identity 
 
 ## Baseline transition and limitations
 
-Upon explicit owner acceptance, HOC-RA v1.0 replaces the original TXT Research Record System for archive record preparation and the original empty manual HOC-MSR for acquired-source indexing. Retain both offline as historical references. Website standards and HOC-WCIM remain separately authoritative. The live repository is the current record reference; a baseline ZIP is a dated fallback, not a live register.
+Following owner acceptance on 10 December 2026, HOC-RA v1.0 replaces the original TXT Research Record System for archive record preparation and the original empty manual HOC-MSR for acquired-source indexing. Retain both offline as historical references. Website standards and HOC-WCIM remain separately authoritative. The live repository is the current record reference; a baseline ZIP is a dated fallback, not a live register.
 
-The candidate retains 57 specialist templates. Visual/artistic and institution-specific extensions require owner direction. Flexible field semantics, overlapping metadata, source identity, rights and historical accuracy require human review. Replacement references are logical, not HTTP redirects; historical allocation non-reuse depends on owner review. Discovered-source acquisition entries may overlap principal records. Concurrent pushes may require rerunning generation. Large-scale performance, exhaustive specialist semantics and multi-record replacement tests have not been established. A private reporting route remains an owner decision.
+The approved baseline retains 57 specialist templates. Visual/artistic and institution-specific extensions require owner direction. Flexible field semantics, overlapping metadata, source identity, rights and historical accuracy require human review. Replacement references are logical, not HTTP redirects; historical allocation non-reuse depends on owner review. Discovered-source acquisition entries may overlap principal records. Concurrent pushes may require rerunning generation. Large-scale performance, exhaustive specialist semantics and multi-record replacement tests have not been established. A private reporting route remains an owner decision.

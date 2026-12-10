@@ -1,6 +1,6 @@
 # Archive documentation
 
-v1.0 baseline candidate. Formal owner acceptance is recorded separately; deployment alone does not establish approval.
+v1.0 baseline approved and locked by the owner on 10 December 2026.
 
 - [Archive User Guide](archive-guide.md)
 - [Record Architecture and Metadata Standard](record-standard.md)

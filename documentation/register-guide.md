@@ -1,11 +1,11 @@
 ---
 version: "1.0"
-status: baseline_candidate
+status: approved
 last_updated: "2026-12-10"
 authority: House of Curwen
 ---
 
-# Register guide — v1.0 baseline candidate
+# Register guide — v1.0 approved baseline
 
 The Master Source Register indexes active, eligible records with acquired or partially_acquired status. Eligibility comes from the template register. Each principal record appears once; alternative copies belong in its source metadata. Distinct records are not automatically merged on title or URL similarity. Review possible duplicates before allocation. The previous HOC-MSR was empty and requires no entry migration.
 

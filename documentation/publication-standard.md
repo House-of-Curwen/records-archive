@@ -5,7 +5,7 @@ title: Website Integration and Publication Standard
 version: "1.0"
 date_created: "2026-12-10"
 last_updated: "2026-12-10"
-status: baseline_candidate
+status: approved
 authority: House of Curwen
 repository: https://github.com/House-of-Curwen/records-archive
 website: https://houseofcurwen.com
@@ -17,7 +17,7 @@ website: https://houseofcurwen.com
 
 **Document identifier:** HOC-RA-PS
 **Version:** 1.0
-**Status:** Baseline candidate — owner approval pending
+**Status:** Approved and locked — 10 December 2026
 
 ## 1. Purpose
 

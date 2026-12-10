@@ -1,7 +1,7 @@
 ---
 document_id: HOC-RA-RP
 version: "1.0"
-status: baseline_candidate
+status: approved
 date_created: "2026-12-10"
 ---
 # Rights and public archive policy

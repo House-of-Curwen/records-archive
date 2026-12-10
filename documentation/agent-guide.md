@@ -1,13 +1,13 @@
 ---
 version: "1.0"
-status: baseline_candidate
+status: approved
 last_updated: "2026-12-10"
 authority: House of Curwen
 ---
 
 # AI and Agent Interaction Guide
 
-Version 1.0 — baseline candidate, 10 December 2026
+Version 1.0 — approved baseline, 10 December 2026
 
 ## Discovery and interpretation
 

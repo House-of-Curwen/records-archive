@@ -5,7 +5,7 @@
 [![Website](https://img.shields.io/badge/Website-House%20of%20Curwen-253D52)](https://houseofcurwen.com)
 [![Archive](https://img.shields.io/badge/Archive-Public-356859)](https://github.com/House-of-Curwen/records-archive)
 [![Format](https://img.shields.io/badge/Format-Markdown%20%2B%20YAML-555555)](https://github.com/House-of-Curwen/records-archive)
-[![Status](https://img.shields.io/badge/Status-v1.0%20Baseline%20Candidate-C49A45)](https://github.com/House-of-Curwen/records-archive)
+[![Status](https://img.shields.io/badge/Status-v1.0%20Approved-478568)](https://github.com/House-of-Curwen/records-archive)
 
 ## About
 
@@ -351,7 +351,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Contribution Policy](documentati
 
 ## Archive Status
 
-The v1.0 baseline candidate is operational and awaits formal owner acceptance. See [CHANGELOG.md](CHANGELOG.md) for establishment history and [baseline notes](documentation/archive-guide.md#baseline-transition-and-limitations) for scope and limitations.
+The v1.0 baseline was approved and locked by the owner on 10 December 2026 and is operational. See [CHANGELOG.md](CHANGELOG.md) for establishment history and [baseline notes](documentation/archive-guide.md#baseline-transition-and-limitations) for scope and limitations.
 
 Start with the [Master Source Register](indexes/master-source-register.md), [Record Catalogue](indexes/record-catalogue.md), [Acquisition Index](indexes/acquisition-index.md), [index navigation](indexes/README.md) or [machine-readable manifest](archive-manifest.json).
 

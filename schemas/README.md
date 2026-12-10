@@ -1,4 +1,4 @@
-# Record schemas v1.0 — baseline candidate
+# Record schemas v1.0 — approved baseline
 
 JSON Schema Draft 2020-12. The universal schema defines shared components; each specialist schema references it and constrains the exact template fields and classification. The validator resolves schemas locally without fetching remote references.
 

@@ -5,7 +5,7 @@ title: Record Lifecycle and Status Standard
 version: "1.0"
 date_created: "2026-12-10"
 last_updated: "2026-12-10"
-status: baseline_candidate
+status: approved
 authority: House of Curwen
 repository: https://github.com/House-of-Curwen/records-archive
 ---
@@ -16,7 +16,7 @@ repository: https://github.com/House-of-Curwen/records-archive
 
 **Document identifier:** HOC-RA-SS
 **Version:** 1.0
-**Status:** Baseline candidate — owner approval pending
+**Status:** Approved and locked — 10 December 2026
 
 ## 1. Purpose
 

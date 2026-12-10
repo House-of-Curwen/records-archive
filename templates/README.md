@@ -1,6 +1,6 @@
 # Record templates
 
-Provisional conversion of Research Record System v1.0. Use the register to select a specialist template. Copy it; never edit the master to create a record. Keep the identifier null until owner allocation. All templates are drafts, not accepted records. Provisional schema validation is available; see ../schemas/README.md.
+Approved conversion of Research Record System v1.0. Use the register to select a specialist template. Copy it; never edit the master to create a record. Keep the identifier null until owner allocation. Blank templates are not accepted historical records. Schema validation is available; see ../schemas/README.md.
 
 ## Filling fields
 
