@@ -1,0 +1,39 @@
+name: Source discovery
+description: Report a historical source not yet recorded
+body:
+- type: markdown
+  attributes:
+    value: Do not include private, sensitive or restricted information. Submissions
+      are proposals subject to owner review.
+- type: textarea
+  id: field_1
+  attributes:
+    label: Source title and creator
+  validations:
+    required: true
+- type: textarea
+  id: field_2
+  attributes:
+    label: Repository, reference or URL
+  validations:
+    required: true
+- type: textarea
+  id: field_3
+  attributes:
+    label: Relevance and acquisition condition
+  validations:
+    required: false
+- type: textarea
+  id: field_4
+  attributes:
+    label: Rights or access information
+  validations:
+    required: false
+- type: checkboxes
+  id: confirmation
+  attributes:
+    label: Submission confirmation
+    options:
+    - label: I have authority to submit my contribution under the applicable repository
+        licence and have identified any third-party material.
+      required: true

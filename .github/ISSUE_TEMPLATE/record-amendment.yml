@@ -1,0 +1,33 @@
+name: Record amendment
+description: Propose an archive metadata amendment
+body:
+- type: markdown
+  attributes:
+    value: Do not include private, sensitive or restricted information. Submissions
+      are proposals subject to owner review.
+- type: textarea
+  id: field_1
+  attributes:
+    label: Record identifier or URL
+  validations:
+    required: true
+- type: textarea
+  id: field_2
+  attributes:
+    label: Proposed amendment
+  validations:
+    required: true
+- type: textarea
+  id: field_3
+  attributes:
+    label: Supporting evidence
+  validations:
+    required: false
+- type: checkboxes
+  id: confirmation
+  attributes:
+    label: Submission confirmation
+    options:
+    - label: I have authority to submit my contribution under the applicable repository
+        licence and have identified any third-party material.
+      required: true
